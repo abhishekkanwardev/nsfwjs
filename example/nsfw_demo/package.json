@@ -21,8 +21,8 @@
     "victory": "^36.0.0"
   },
   "scripts": {
-    "start": "react-app-rewired start",
-    "build": "react-app-rewired --openssl-legacy-provider build",
+    "start": "node init && react-app-rewired start",
+    "build": "node init && react-app-rewired --openssl-legacy-provider build",
     "test": "react-app-rewired test",
     "eject": "react-scripts eject"
   },
